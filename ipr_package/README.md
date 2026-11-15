@@ -23,7 +23,7 @@ Produces, in `../results/`:
 
 ### 2. Build the progress report
 
-    python build_ipr.py --results ../results --student "STUDENT_NUMBER" --name "FULL_NAME" --supervisor "SUPERVISOR_NAME" --out "STUDENT_NUMBER-FULL_NAME-report.docx"
+    python build_ipr.py --results ../results 
 
 ## Dependencies
 
