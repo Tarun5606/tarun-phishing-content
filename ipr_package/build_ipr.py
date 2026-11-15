@@ -1,14 +1,3 @@
-"""
-build_ipr.py — assembles the IPR .docx from pipeline.py's output.
-
-Usage (after pipeline.py has run):
-    python3 build_ipr.py --results results/ --student 12345678 \
-                         --name "Tarun" --supervisor "Dr. Supervisor Name" \
-                         --out "12345678-Tarun-IPR.docx"
-
-Produces a submission-ready Word document (~12 pages) with every section
-the rubric requires, with the real EDA + baseline + SHAP numbers plugged in.
-"""
 import argparse, json, textwrap
 from pathlib import Path
 
@@ -637,7 +626,7 @@ def section5(doc):
          "against named alternatives, which is the standard the final report will hold "
          "every methodological decision to.")
 
-    h2(doc, "5.5 Testing, validation and edge cases")  # keep inline
+    h2(doc, "5.5 Testing, validation and edge cases")  
     para(doc,
          "Unit tests in tests/ cover the preprocessing pipeline (fits transformers on train "
          "only, applies them to test unchanged) and the feature-family subset selector "
@@ -650,8 +639,6 @@ def section5(doc):
          "across the two datasets and may require explicit documentation of what the "
          "cross-dataset test can and cannot measure).")
     doc.add_page_break()
-    doc.add_page_break()
-
 
 def references(doc):
     h1(doc, "References")

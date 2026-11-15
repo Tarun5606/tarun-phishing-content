@@ -1,6 +1,5 @@
 """
 pipeline.py — UCI 2015 Phishing Websites: EDA + baselines + SHAP.
-Runs end-to-end and dumps every artefact the IPR needs.
 
 Usage (from the repo root, after the dataset is loaded):
     python3 pipeline.py --data data/raw/uci2015/uci2015_phishing.csv --out results/
