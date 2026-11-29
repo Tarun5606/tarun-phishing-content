@@ -19,3 +19,4 @@ mlruns/
 Thumbs.db
 .pytest_cache/
 .coverage
+data/common/
